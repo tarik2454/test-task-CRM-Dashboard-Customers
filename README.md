@@ -4,7 +4,7 @@
 
 ## Visit site
 
-👉&nbsp;<a href="https://test-task-crm-dashboard-customers.vercel.app/" target="_blank">Click
+👉&nbsp;<a href="https://tarik2454.github.io/test-task-CRM-Dashboard-Customers/" target="_blank">Click
 here</a>
 
 ## Technologies used
